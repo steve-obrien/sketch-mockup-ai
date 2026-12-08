@@ -1,0 +1,19 @@
+{
+	"repository": "https://github.com/db3ai/framework",
+	"baseRevision": "070503d4691ba772eb4ab3685e766b92a01789d1",
+	"uncommittedChanges": false,
+	"artifacts": [
+		{
+			"name": "@db3.ai/pure",
+			"version": "0.1.0",
+			"filename": "db3.ai-pure-0.1.0-04f14a5128d3d817.tgz",
+			"sha256": "04f14a5128d3d8176e7511ad3a43d2fed67b241e8c901cf3dd8efc467b661f95"
+		},
+		{
+			"name": "@db3.ai/app",
+			"version": "0.1.0",
+			"filename": "db3.ai-app-0.1.0-c55c34340b0000d4.tgz",
+			"sha256": "c55c34340b0000d4b42c19ab5bee30c2a78848fd44752baf207ca367b5c89965"
+		}
+	]
+}

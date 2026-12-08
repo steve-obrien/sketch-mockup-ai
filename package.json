@@ -1,0 +1,41 @@
+{
+	"name": "sketch-mockup-ai",
+	"version": "0.0.0",
+	"private": true,
+	"type": "module",
+	"engines": {
+		"node": ">=24"
+	},
+	"scripts": {
+		"dev": "node --import tsx scripts/dev.mjs",
+		"build": "npm run check && vite build --configLoader runner && db3 build:server --entry server/index.ts",
+		"start": "node dist-server/index.mjs",
+		"check": "vue-tsc --noEmit",
+		"test": "vitest run --configLoader runner",
+		"db3": "db3",
+		"db:migrate": "db3 db:migrate",
+		"db:make:migration": "db3 db:make-migration"
+	},
+	"dependencies": {
+		"@db3.ai/app": "file:vendor/db3.ai-app-0.1.0-c55c34340b0000d4.tgz",
+		"@db3.ai/pure": "file:vendor/db3.ai-pure-0.1.0-04f14a5128d3d817.tgz",
+		"@fastify/rate-limit": "^11.3.0",
+		"@fastify/static": "^10.1.7",
+		"@tailwindcss/node": "^4.2.4",
+		"dotenv": "^17.4.2",
+		"fastify": "^5.12.7",
+		"tailwindcss": "^4.2.4",
+		"tsx": "^4.21.0",
+		"vue": "^3.5.44",
+		"zod": "^4.6.7"
+	},
+	"devDependencies": {
+		"@tailwindcss/vite": "^4.2.4",
+		"@types/node": "^25.9.3",
+		"@vitejs/plugin-vue": "^6.0.6",
+		"typescript": "^6.0.3",
+		"vite": "^8.3.5",
+		"vitest": "^4.1.12",
+		"vue-tsc": "^3.3.4"
+	}
+}
