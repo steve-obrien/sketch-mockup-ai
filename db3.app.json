@@ -8,6 +8,8 @@
 	"database": { "engine": "mariadb", "migrate": "db:migrate" },
 	"env": {
 		"required": ["APP_ORIGIN"],
-		"optional": ["STUDIO_OPENAI_API_KEY"]
+		"optional": [
+			{ "name": "STUDIO_OPENAI_API_KEY", "description": "OpenAI API key the AI designs mockups with. Without it you can draw, but nothing is designed.", "link": "https://platform.openai.com/api-keys" }
+		]
 	}
 }

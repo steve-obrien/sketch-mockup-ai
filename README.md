@@ -6,6 +6,8 @@ Boxes, squiggles and crosses become a navigation bar, a hero, a signup form, car
 
 It is an experiment, and a small, complete example of an app built on the [db3 framework](https://db3.ai/framework).
 
+[![Deploy to db3](https://db3.ai/deploy-button.svg)](https://db3.ai/deploy?repo=github.com/steve-obrien/sketch-mockup-ai)
+
 ## How it works
 
 1. **The sketch stays vector.** Each stroke is read in the browser as soon as it ends (`shared/sketch.ts`): a closed loop is a box, an X inside a box is an image, a squiggle is text (a tall one is a heading), and two or more thin boxes inside a box make a form. Boxes nest inside the smallest box around them, which gives a layout tree with exact positions and your notes.
@@ -21,6 +23,10 @@ It is an experiment, and a small, complete example of an app built on the [db3 f
 - `ActiveRecord` models and generated migrations for designs.
 - The `Ai` service for every model call, which records each request and applies rate limits.
 - The `db3` command line tool for migrations and the server build.
+
+## Deploy it on db3
+
+Click **Deploy to db3** above. Sign in to db3 (or create an account), paste an OpenAI key when it asks, and press Deploy. db3 gives you your own copy of this code, a MariaDB database and a public address. Nothing runs on your computer. `db3.app.json` tells db3 how to run the app and which variables to ask for.
 
 ## Run it locally
 
